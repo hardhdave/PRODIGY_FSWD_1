@@ -1,0 +1,7 @@
+{% extends "layout.html" %} {% block content %}
+<h2>Dashboard</h2>
+<p>Welcome, {{ username }}!</p>
+<p>Your role: {{ role }}</p>
+<a href="{{ url_for('routes.admin') }}">Admin Panel</a><br />
+<a href="{{ url_for('auth.logout') }}">Logout</a>
+{% endblock %}
